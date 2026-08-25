@@ -208,12 +208,6 @@ Please follow Kotlin code style & run `./gradlew lint` before PR.
 
 ---
 
-## 📄 License
-
-No license file yet — consider adding `MIT` or `GPL-3.0`.  
-Until then, all rights reserved to [@crypt-1sx](https://github.com/crypt-1sx).
-
----
 
 ## 🙏 Acknowledgements
 
