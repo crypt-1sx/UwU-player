@@ -217,8 +217,3 @@ Please follow Kotlin code style & run `./gradlew lint` before PR.
 - [Media3](https://developer.android.com/jetpack/androidx/releases/media3) — modern playback
 
 ---
-
-<p align="center">
-  <b>Made with 💜 & a little UwU energy</b><br/>
-  <sub>Star ⭐ the repo if you like the glass!</sub>
-</p>
