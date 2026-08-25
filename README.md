@@ -25,7 +25,7 @@
 
 ---
 
-## ✨ Screenshots
+##  Screenshots
 
 <p align="center">
   <img src="screenshots/screenshot-01.jpg" width="260" alt="Library & Player" />
@@ -47,7 +47,7 @@ Unlike generic players, UwU adapts to *your* music — extracting vibrant palett
 
 > Built 100% in **Kotlin** + **Jetpack Compose**, with zero XML layouts.
 
-## 🚀 Features
+##  Features
 
 ###  UI / UX — Glassmorphism Done Right
 - **Liquid Glass Cards** — `Haze` + `Liquid` library for frosted, refractive surfaces (`frost`, `tint`, `refraction`)
