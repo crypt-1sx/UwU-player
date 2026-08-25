@@ -39,7 +39,7 @@
 
 ---
 
-## 🌸 About
+## About
 
 **UwU Player** is a modern, open-source local music player for Android that turns your music library into a living, breathing glass interface.
 
@@ -49,7 +49,7 @@ Unlike generic players, UwU adapts to *your* music — extracting vibrant palett
 
 ## 🚀 Features
 
-### 🎨 UI / UX — Glassmorphism Done Right
+###  UI / UX — Glassmorphism Done Right
 - **Liquid Glass Cards** — `Haze` + `Liquid` library for frosted, refractive surfaces (`frost`, `tint`, `refraction`)
 - **Dynamic Wallpaper Background** — blurred wallpaper downsampled to 20% for RAM efficiency (`WallpaperLoader`)
 - **Adaptive Atmospheric Tint** — accent color darkened by 45% HSV brightness, fades with sheet drag progress
@@ -57,14 +57,14 @@ Unlike generic players, UwU adapts to *your* music — extracting vibrant palett
 - **Edge-to-edge Immersive** — transparent status/nav bars via `WindowCompat.setDecorFitsSystemWindows(false)`
 - **Animated Content** — `AnimatedContent` + `animateColorAsState` for song transitions & palette shifts (300ms tween)
 
-### ▶️ Playback — Media3 Power
+###  Playback — Media3 Power
 - **ExoPlayer + MediaSessionService** — background playback, notification controls, `mediaPlayback` foreground service
 - **Full Controls** — Play/Pause (buffering-aware), Next/Prev, Shuffle, Repeat `OFF → ONE → ALL`, Seek via `GlassProgressSlider`
 - **Gapless Queue** — `setMediaItems()` with index preservation, `playWhenReady` sync
 - **Progress Persistence** — saves `last_song_id` + `last_position` every second via `SharedPreferences`
 - **Audio Focus & Lifecycle** — `MediaController` via `SessionToken` & `ListenableFuture`
 
-### 📚 Library & Organization
+###  Library & Organization
 - **Smart MediaStore Query** — filters `IS_MUSIC != 0 && DURATION >= 30s` at SQL level, ignores ringtones
 - **Tabs** — `SONGS` / `FAVORITES` / `PLAYLISTS` with `HorizontalPager`
 - **Playlists** — create, rename, add/remove songs, persistent via `Gson` + `SharedPreferences`
@@ -74,7 +74,7 @@ Unlike generic players, UwU adapts to *your* music — extracting vibrant palett
 - **Edit Mode** — inline title editing + album art picker (`GetContent` image/*) with `takePersistableUriPermission`
 - **Scoped Storage Delete** — `RecoverableSecurityException` → `IntentSender` flow for Android 10+
 
-### 🎯 Personalization & Extras
+###  Personalization & Extras
 - **Palette Extraction** — `ColorExtractor` with `maximumColorCount(8)` + HSV boosting (saturation >0.35, brightness 0.4-0.95), grayscale detection (<0.08 → fallback)
 - **Palette Cache** — LRU (100 entries) in-memory + `palettePrefs` disk cache (`dominant,vibrant,muted,accent,accentSurface`)
 - **Sleep Timer & Stats** — listening time tracking, sleep timer auto-pause
@@ -82,7 +82,7 @@ Unlike generic players, UwU adapts to *your* music — extracting vibrant palett
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -97,7 +97,7 @@ Unlike generic players, UwU adapts to *your* music — extracting vibrant palett
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 UwU-player/
@@ -134,7 +134,7 @@ GlassTypography // titleLarge 22sp Bold -0.5ls, timeCode Monospace
 
 ---
 
-## 🏗️ Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Android Studio Ladybug+ / Hedgehog+
@@ -172,7 +172,7 @@ Runtime request is handled in `MainActivity` with `RequestMultiplePermissions` +
 
 ---
 
-## 🎨 How Dynamic Theming Works
+##  How Dynamic Theming Works
 
 1. **Wallpaper** is loaded via `WallpaperLoader` → downsampled 0.2× (8 MB → ~160 KB)
 2. On song change, `PlayerViewModel.loadAlbumArtPalette()`:
@@ -184,7 +184,7 @@ Runtime request is handled in `MainActivity` with `RequestMultiplePermissions` +
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] Equalizer (Media3 `LoudnessEnhancer` / `BassBoost`)
 - [ ] Lyrics (LRC) sync & display in glass card
@@ -195,7 +195,7 @@ Runtime request is handled in `MainActivity` with `RequestMultiplePermissions` +
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! 
 
@@ -209,7 +209,7 @@ Please follow Kotlin code style & run `./gradlew lint` before PR.
 ---
 
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 - [Haze](https://github.com/chrisbanes/haze) by Chris Banes — natural blur
 - [Liquid Glass](https://github.com/fletchmckee/liquid) — refraction
